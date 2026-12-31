@@ -15,169 +15,156 @@ cover:
 ShowToc: true
 categories: []
 ---
-**Het geluid (2026) van Arthur Hovenkamp**\
-Ik lig in bed.
+**De tussenruimte (2026) van Arthur Hovenkamp**
 
-Het was de bedoeling om naar een feest te gaan. In plaats daarvan ben ik uren bezig geweest om bezig te gaan met een opdracht voor mijn studie, daarna ben ik gebeten door Woezel omdat ik haar met te weinig aandacht en te veel afleiding aan het aaien was.
+Op dagen dat ik naar Groningen moet, als ik geen haast heb,
+hou ik ervan om tien minuten voordat de trein komt op het perron te staan. De
+trein ervoor is dan al acht minuten vertrokken en ben ik even helemaal alleen
+in deze tussenruimte.
 
-Nu lig ik, met Woezel op mijn borst, te luisteren naar een geluid uit de muren.
+Deze keer liep de wandeling anders dan verwacht, aangezien ik
+er negen in plaats van veertien minuten over heb gedaan.
 
-Het is een gezoem, of geklots, dat resoneert en resoneert met steeds andere harmoniserende klanken. Het is een vreemd geluid, het klinkt mechanisch en organisch. Een beeld van mijn buurvrouw op een hometrainer schiet mij te binnen.
+Ik zal vijftien minuten moeten wachten, dat is niet erg.
 
-Zou zij midden in de nacht erachter zijn gekomen dat ze vierduizend in plaats van tienduizend stappen heeft gezet?
+Op het bord staat echter een mededeling. Rode letters doorbreken
+het normaliter witblauwe scherm.
 
-Waarom heb ik het geluid dan nog nooit eerder gehoord?
+“Let op: trein heeft ca. 20 minuten vertraging.”
 
-Om het gezoem, het geklots, te kunnen traceren sta ik op, waarvoor ik de blazende Woezel van mij af laat glijden. Op de overloop klinkt het harder. Het komt uit de muren, of althans, voorbij de twee wandkasten tussen mijn overloop en het huis van mijn buurvrouw.
+Ik zal vijfendertig minuten moeten wachten, dat is erg lang.
 
-Als ik de wandkasten open doe klinkt het geluid harder dan eerst. Dusdanig hard dat het geluid van dichtbij moet komen.
+Heen en weer naar huis lopen zal achttien tot achtentwintig
+minuten duren. Om dan minimaal zeven tot maximaal zeventien minuten thuis te
+kunnen wachten.
 
-Het geluid komt van boven.
+Teruglopen is niet de moeite waard, ik blijf op het station.
 
-Het komt van mijn zolder.
+Mijn vaste plek is tegen een paal naast de liftschacht. Het
+is precies overdekt tegen de regen en bovendien stap je vanaf daar ingestapt te
+hebben vrijwel altijd uit bij de roltrap van het perron in Groningen.
 
-Boven de wandkasten bevindt zich de CV ketel en de zonneboiler. Een aantal weken terug, in de nadagen van de zomer en gedurende de herfst, had ik geen warm water in huis. Alleen als er zonlicht werd opgevangen door mijn zonnepaneel kon in kort douchen. Afwassen deed ik met kokend water uit de waterkoker en mijn huis verwarmde ik niet. Gasten maakten gebruik van mijn dekens, maar mij maakte de tempratuur niet zoveel uit, altijd ergens tussen de zeven en zestien graden. Uiteindelijk heb ik het probleem verholpen door de CV ketel bij te vullen, wat alleen lukte omdat mijn moeder mij op een extra ventiel wees om open te draaien. Hierdoor kon ik de thermostaat weer warm zetten, op negentien graden.
+Waar ik over drieënvijftig minuten pas zal zijn.
 
-Nu is het nog aardig warm, toch?
+Ik kon weten dat ik vijf minuten te vroeg was. Aangezien ik
+snel aan het lopen was.
 
-Om hier zeker van te zijn ga ik vanaf de overloop de trap af om in de woonkamer de thermostaat te checken. Want misschien is de verwarming bezig het huis op te warmen. Dit blijkt niet het geval te zijn, het is al afgekoeld naar zeventien graden. Het kan niet de CV ketel zijn, evenmin als het de zonneboiler kan zijn.
+Ik kon weten dat ik twintig minuten te vroeg was als ik de
+reisplanner had gebruikt.
 
-Ik besluit er niet te veel over na te willen denken en ga weer naar bed.
+Dan was ik twintig of vijfentwintig minuten later vertrokken.
 
-Een uur lang probeer ik te slapen, met Woezel bij mijn voeten doe ik mijn best niet te willen nadenken over het geluid. Zonder afleiding lukt dit niet. Lezen lijkt mij een goed idee.
+Als ik de vertrektijden niet uit mijn hoofd wist had ik de
+reisplanner vast gecheckt. Toch lijkt het onontkoombaar, kennis hebben van
+vertrektijden als je drie jaar lang in dezelfde stad studeert. Ook al ga ik er
+vandaag niet voor mijn studie naartoe.
 
-“No live organism can continue for long to exist sanely under conditions of absolute reality…”
+Normaal, als ik tien minuten sta te wachten, kijk ik graag
+naar de kauwtjes en luister ik naar muziek. Nu heb ik mijn koptelefoon niet bij
+me.
 
-Zou het geluid van een vogel of insect zijn?
+In de lente maken de kauwtjes nesten onder de hoge
+overkapping van het station, terwijl ze dan op de perrons en op het spoor naar
+voedsel zoeken. Nu is het geen lente.
 
-Zulke dieren maken vreemde geluiden. Ik moet aan uilskuikens en hun aanhoudende geschreeuw om voedsel denken. Misschien is er een uil in nood en moet ik het dier redden. Alleen durf ik niet naar de donkere zolder toe.
+Ik moet stoppen.
 
-Zou het een steenmarter zijn?
+Ik focus mij op het negatieve wat aan de hand is. Op het niet
+vijfentwintig minuten later vertrokken te zijn, op het vandaag niet te hoeven
+studeren, op het niet meehebben van mijn koptelefoon en op de lege nesten.
 
-Marters heb ik nog nooit gehoord, maar als het een marter is en de marter in nood is moet ik wel de zoldertrap op. Daarmee kan ik immers het buurtje van de sloop redden, aangezien steenmarters beschermde dieren zijn. Hun uit oude huizen bestaande habitat mag niet worden aangetast. In tegenstelling tot het habitat van antikrakers, dat vrijwel altijd wordt gesloopt.
+Ik sta hier wél en de kauwtjes klauteren en kuieren nu óók op
+het perron en over het spoor.
 
-“it had stood so for eighty years and might stand so for eighty more.”
+Ik en de kauwtjes zijn samen in deze tussenruimte.
 
-Door de sloop is bijna iedereen al uit het buurtje vertrokken. Straks blijf ik alleen achter, of anders Woezel de buurtkat. Ik merk dat ze steeds vaker bij mij is, terwijl wij als antikrakers geen huisdieren mogen hebben.
+Een kauwtje loopt met grote stappen langs het hekwerk van de
+grote trap. Zijn of haar schaduw is erg lang door het felle licht, waardoor de
+stappen erg groot lijken.
 
-“and whatever walked there, walked alone.”
+Vorig jaar kwam ik hier een oudere man tegen. Hij kwam er met
+zijn rollator achter dat de enige lift van het perron niet werkte. De
+reisassistentie zei dat ze hem niet van dienst konden zijn, omdat de lift niet
+werkte. Toen heb ik zijn rollator van de trap getild en samen met een rekruut
+van de kazerne hem bij de arm trede voor trede van de trap begeleid.
 
-Het geluid is gestopt.
+Het kauwtje loopt een beetje als de oudere man. Rustig sjokt
+hij over het perron.
 
-Drie eekhoorns springen van tak naar tak en van boom naar boom. Ze zijn niet blij, want er zit een boommarter achter ze aan. De boommarter spring ook van tak naar tak en van boom naar boom. Hij heeft zijn blik ergens anders op gezet.
+Aan de andere kant van het spoor zitten twee kauwtjes naast
+elkaar op het hek. Eén van hen vliegt op, duikt op de ander, waarna ze achter
+elkaar aan verder vliegen.
 
-Hij springt.
+Toen ik op de middelbare school zat in Groningen parkeerde ik
+mijn fiets altijd achter dat hek bij het station. Het werd toen al onveilig
+genoemd, maar daar had ik nog nooit wat van gemerkt. Totdat ik op een dag
+terugkwam van school en elke band van elke fiets lek gestoken was met een mes.
 
-Ik schrik wakker.
+De twee kauwtjes lijken mij ook zulke types. Stelletje
+vandalen.
 
-Het geluid is weer begonnen.
+Er klinkt luid gekras van verderop het perron. De twee zijn
+aan het ruziën om een groot stuk brood. De oudste, degene die zonet nog op de
+ander dook, probeert het voor zich te houden, maar weet zijn jongere broer
+amper van zich weg te pikken.
 
-Adrenaline begint op te lopen.
+Voordat de overkapping er was, toen mijn band werd lek gestoken,
+was er geen lift op het station. De enige manier om van de oostkant naar de
+westkant van het station te gaan was via een gigantische tijdelijke stalen brug.
+Het stond waar de broers nu aan het vechten zijn. De omweg had ik er graag voor
+over.
 
-Snel sta ik op en loop naar de overloop toe. Daar staar ik naar het luik naar de zolder toe. Op de tast doe ik het licht van de overloop aan, het licht van de zolder doet het niet. Zachtjes trek ik aan het touw om het luik naar beneden te krijgen. Het gaat zachtjes open, het gezoem, het geklotst, wordt harder. Het gaat door en door, steeds meer als de doodsreutels van een stervend schepsel.
+Op een afstand kijkt een vierde kauwtje toe hoe haar twee
+broers aan het vechten zijn. Zij heeft het vast haar hele leven erg te verduren
+gehad met de twee.
 
-Plots is het stil.
+De oudere man staat nu voor mij. Hij is niet meer aan het
+sjokken, maar heeft zijn ogen gericht op de mijne. Nu zie ik dat ik mij heb
+vergist, dat ze de oudere moeder van de drie is.
 
-Behalve het kloppen van mijn hart is er geen geluid meer te horen.
+“Sorry mevrouw.”
 
-Doodse stilte.
+Ze knippert met haar ogen, schut haar donzige grijszwarte
+verenkleed met enkele witte veertjes uit.
 
-Langzaam laat ik het touw vieren, snel doe ik het licht uit en spring onder de dekens. Daar blijf ik liggen totdat mijn hart minder snel klopt. Dan kijk ik naar de deuropening, mijn nachtlampje brand nog, de deur staat nog open. Verder zie ik niks, alleen Woezel, die mij lief aankijkt, waarna ze haar ogen naar boven keert.
+“Ze zijn fanatiek bezig hè mevrouw?”
 
-Nogmaals besluit ik er niet te veel over te willen nadenken. Daarvoor ben ik te moe.
+Ze stemt in en vliegt op. Anders dan de oudere man heeft zij
+geen rollator, lift of hulp van filosofiestudenten en kazernerekruten nodig.
 
-Ik ben thuis, in mijn slaapkamer, maar volkomen leeg. De muren zijn wit, de zon schijnt naar binnen. Over de muren heen zijn aderen te zien, gemaakt van beigezwart schimmel in hoekige patronen. De aderen kloppen nog maar amper.
+De omweg over de stalen brug had ik er graag voor over. Het
+eerste meisje dat ik leuk vond nam altijd een bus die vanaf daar vertrok. We
+hebben nooit een woord gewisseld, maar we hebben wel veel naar elkaar gekeken.
+Ook eens in beiden busdeuren gestaan, oog in oog, waarna de buschauffeur liep
+dat we door moesten lopen.
 
-Er is een reden dat het huis gesloopt wordt.
+De jongste broer heeft al meerdere stukjes weggepikt en
+verderop het perron opgegeten, maar het zusje kijkt nog steeds alleen maar toe.
+De moeder is nu op het brood gedoken, maar haar oudste zoon slaat hard terug.
 
-Het kan geen thuis meer zijn.
+Ik schrik.
 
-Gelukkig ben ik onderweg naar mijn volgende huis, samen met de gezinskat Kruimeltje sta ik op de veranda.
+Ze beginnen met elkaar te vechten.
 
-Het is een groot huis.
+Ook de jongste broer kijkt op een afstandje toe.
 
-Ik mag hier wonen van de eigenaresse. Zij woont zelf ook nog in het huis, maar gebruikt maar één kamer. Ik weet niet welke.
+Het zusje vliegt voor het eerst op. Zij landt verderop het
+perron en loopt langzaam maar doelbewust naar het stuk brood toe.
 
-Kruimeltje haal ik binnen alvast uit de reismand, zodat hij vrij kan rondlopen zonder dat hij onder de veranda duikt.
+Ineens vliegt ze op en grijpt ze het stuk brood.
 
-Ik wacht buiten.
+De jongste broer vliegt erachteraan, gevolgd de oudste broer
+en hun moeder. Over de overkapping heen.
 
-De roodbruine verf van de veranda schilfert. De bakstenen muren zijn dik, waardoor de voordeur en de ramen lijken op de gelaatstrekken van een bejaard persoon.
+Achter mij arriveert de bus die ik vroeger zo graag nam.
 
-Tijd om naar binnen te gaan.
+Dat had vandaag ook gekund.
 
-Kruimeltje schiet uit de voordeur en duikt met zijn eigenwijze staart geheven onder de veranda. Ik kijk naar hem, terwijl hij kopjes geeft aan de fundatie van het huis verdwijnt hij in een luchtschaft.
+Met de bus naar Groningen duurt slechts zevenentwintig
+minuten.
 
-De muren van het huis zijn ook aan de binnenkant van baksteen, de vloeren zijn afwegend van beton en hout. Ik durf geen deuren open te maken in mijn zoektocht naar Kruimeltje, maar gelukkig heeft de woonkamer geen deur. Het is donker, de vloer is van hout. Tussen de kieren van de vloer door is licht te zien. Onder het huis in een kelder.
+Nu is het te laat.
 
-Ik trek aan een plank, er gaat een leuk open.
+Het stuk brood valt van de overkapping op het spoor.
 
-Zonder te kijken spring ik naar beneden.
-
-Het vierkant en stoffig. Vanuit elke hoek valt licht naar binnen, luchtschachten zoals waar Kruimeltje doorheen is gekropen. Eén van de schachten laat minder licht door. Daar, gecamoufleerd, is het grijze gezichtje met de witte stip van Kruimeltje gezien. Hij lijkt niet verder de kelder of terug de luchtschaft te kunnen.
-
-Boven ons gaat de voordeur open.
-
-“Joehoe!”
-
-Het is mijn moeder.
-
-“Mamma! Kruimeltje zit vast.”
-
-Door de kelder, het luik, de woonkamer en de gang ren in naar de voordeur toe.
-
-“Hé, grijze muis. Kom je bij Arthur sociëren?”
-
-Buiten staat mijn moeder met Kruimeltje in haar armen.
-
-We gaan naar binnen.
-
-We krijgen een rondleiding van de eigenaresse.
-
-“Hier hebben we de hal die naar de bijkeuken loopt met een doorgang naar de keuken die achterin het huis zit en een weg naar de woonkamer heeft waar een weg naar de hal te vinden is waar we nu zijn.”
-
-We lopen de trap op, de eigenaresse loopt voorop en mijn moeder achteraan. Op de overloop gaat de eigenaresse klaarstaan om alweer een verhaal te vertellen. Daar heb ik geen zin in, ik doe een deur open.
-
-“Hier hebben we de kleine slaapkamer…”
-
-Kleine slaapkamers vind ik prettiger dan grote slaapkamers. Slapen hoort knus te zijn.
-
-“met een eigen badkamer…”
-
-De eigenaresse en mijn moeder lopen de badkamer in. Kruimeltje staart een hoek van de slaapkamer in. Het is een valse hoek. Ik hoor er niet naar de kijken. Heel eventjes kijk ik toch.
-
-Ik zie een portret met een bekend gezicht, omringd met bloemen en jaartallen. Veldbloemen en 1925 tot 2020. Het portret staat naast een plateau, beladen met nog meer veldbloemen en een grafkist. De open deksel met voering bekleed, doodsbleke handen en ijzige gelaatstrekken steken uit.
-
-De rondleiding is afgelopen.
-
-We gaan naar de kelder toe.
-
-De kelder is nog steeds hetzelfde, maar mijn moeder ontdekt een bordeauxrode deur met een klein raampje op ooghoogte. Het was mij niet opgevallen toen ik op zoek was aan Kruimeltje, maar toen hoorde de deur er ook al te zijn.
-
-Mijn moeder doet de deur open, ik en Kruimeltje volgen haar.
-
-We zijn in de grote slaapkamer.
-
-Grote slaapkamers klinken beter dan kleine slaapkamers. Je kan er misschien meer in kwijt, maar het is niet knus. Deze grote slaapkamer heeft rode zweerlampen en tapijten op de vloer en aan de muren. Toch is de kamer leeg, want het is een grote slaapkamer.
-
-“Hier hebben we de grote slaapkamer, met een eigen badkamer en een valse hoek.”
-
-Het is de kamer van de eigenaresse.
-
-Ze praten verder, Kruimeltje staart naar de valse hoek. Ik doe mijn best er niet naar te willen kijken. Heel even staar ik met Kruimeltje mee.
-
-Ik zie hetzelfde portret, dezelfde bloemen en jaartallen. Ernaast hetzelfde plateau, meer van dezelfde bloemen en dezelfde grafkist.
-
-De kist is gelukkig dicht.
-
-Ik doe de grafkist open.
-
-Kruimeltje rent weg.
-
-Het gezoem, het geklots, is weer begonnen.
-
-Ze is weer aan het sterven.
-
-Ik schrik wakker.
-
-Het geluid is weer begonnen.
+De trein dendert eroverheen.
